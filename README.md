@@ -4,7 +4,7 @@
 «العميل»، فيُستخرج رقم جوال العميل (05xxxxxxxx) مباشرة دون زر التقاط، ثم خيارات:
 اتصال، واتساب بجملة جاهزة قابلة للتعديل، نسخ، مسح جديد.
 
-- الحزمة: `com.alaataheri.invoicephone` — نسخة 1.1.0 (versionCode 13)، arm64-v8a فقط.
+- الحزمة: `com.alaataheri.invoicephone` — نسخة 1.1.1 (versionCode 14)، arm64-v8a فقط.
 - OCR: ML Kit Text Recognition **المدمج** داخل APK — يعمل فورًا دون اتصال ودون
   تنزيل نموذج أول مرة. إذن `INTERNET` موجود منذ 1.1.0 لفحص التحديث من
   GitHub Releases فقط (طلب GET واحد لأحدث إصدار عند الفتح)، ولا رفع لأي
@@ -43,7 +43,7 @@
 ```bash
 ~/workspace/tools/run-gradle.sh :app:assembleRelease
 # الناتج: app/build/outputs/apk/release/app-release.apk
-# النسخة المسلّمة: out/Invoice-Phone-Scanner-1.1.0.apk
+# النسخة المسلّمة: out/Invoice-Phone-Scanner-1.1.1.apk
 # نسخة غير موقّعة لتوقيع المطوّر الخاص: ~/workspace/tools/run-gradle.sh :app:assembleRelease -Punsigned
 ```
 

@@ -8,17 +8,16 @@ android {
         applicationId "com.alaataheri.invoicephone"
         minSdk 26
         targetSdk 36
-        versionCode 13
-        versionName "1.1.0"
+        versionCode 14
+        versionName "1.1.1"
         ndk { abiFilters "arm64-v8a" }
     }
-
 
     buildTypes {
         release {
             minifyEnabled true
             shrinkResources true
-            // Release غير موقّع عمدًا في سورس النشر: يوقّعه المطوّر بتوقيعه الخاص
+            // نسخة Release غير موقّعة عمدًا: يوقّعها المالك بتوقيعه الخاص
             proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
         }
     }
